@@ -17,3 +17,9 @@
 | C – Státy světa | [staty_sveta.md](staty_sveta.md) | `staty.py` |
 | D – Košík | [kosik.md](kosik.md) | `kosik.py` |
 | E – Rodné číslo | [rodne_cislo.md](rodne_cislo.md) | `rodne_cislo.py` |
+
+## Licence
+
+© Adam Fišer. Zadání cvičení je dostupné pod licencí [CC BY-NC-SA 4.0](LICENSE): uveďte autora a odkaz na zdroj, neužívejte komerčně, odvozená díla šiřte pod stejnou licencí.
+
+Startovací kód a testy jsou pod licencí [MIT](LICENSE-CODE). Vlastní řešení zůstává dílem svého autora.
